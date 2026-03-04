@@ -1,0 +1,24 @@
+{
+    "niveles_completados": [
+        "1-1",
+        "1-2",
+        "1-3"
+    ],
+    "puntuacion_total": 1202,
+    "monedas": 519,
+    "mejor_racha": 2,
+    "nivel_jugador": 3,
+    "exp_jugador": 39,
+    "tiempo_total_jugado": 169.2878758907318,
+    "power_ups": {
+        "pista": 0,
+        "tiempo": 0,
+        "letra": 0,
+        "saltear": 0
+    },
+    "logros_completados": [
+        "primer_paso",
+        "veloz",
+        "perfecto"
+    ]
+}

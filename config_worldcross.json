@@ -1,0 +1,16 @@
+{
+    "volumen_musica": 0.995,
+    "volumen_efectos": 0.8,
+    "musica_activada": true,
+    "efectos_activados": true,
+    "pantalla_completa": false,
+    "calidad_grafica": "alta",
+    "idioma": "es",
+    "controles": "mouse",
+    "dificultad_predeterminada": "normal",
+    "notificaciones": true,
+    "animaciones": true,
+    "antialiasing": true,
+    "vsync": true,
+    "fps_limite": 60
+}
